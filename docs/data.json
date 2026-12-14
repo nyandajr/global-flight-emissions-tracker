@@ -1,107 +1,111 @@
 {
-  "generated_at": "2026-12-14T03:18:39.075751+00:00",
-  "opensky_snapshot_time": 1797218257,
-  "aircraft_tracked_total": 6845,
-  "aircraft_airborne": 5990,
-  "co2_kg_today_cumulative": 203173823.2,
-  "co2_kg_this_snapshot": 13299563.1,
+  "generated_at": "2026-12-14T03:33:32.467919+00:00",
+  "opensky_snapshot_time": 1797219140,
+  "aircraft_tracked_total": 6756,
+  "aircraft_airborne": 5940,
+  "co2_kg_today_cumulative": 216249452.9,
+  "co2_kg_this_snapshot": 13075629.7,
   "phase_breakdown_pct": {
-    "cruise": 64.5,
-    "descent": 20.8,
-    "climb": 14.7
+    "cruise": 64.4,
+    "climb": 13.6,
+    "descent": 22.0
   },
   "region_aircraft_counts": {
-    "north_america": 3321,
-    "east_asia": 675,
-    "oceania": 470,
-    "europe": 456,
-    "other": 383,
-    "south_asia": 320,
-    "south_america": 171,
-    "middle_east": 122,
-    "east_africa": 9
+    "north_america": 3193,
+    "east_asia": 681,
+    "europe": 510,
+    "oceania": 482,
+    "other": 367,
+    "south_asia": 337,
+    "south_america": 179,
+    "middle_east": 120,
+    "east_africa": 7
   },
   "airline_leaderboard": [
     {
-      "airline": "DAL",
-      "co2_kg_per_hour": 3180224.0,
-      "aircraft_tracked": 364
-    },
-    {
       "airline": "AAL",
-      "co2_kg_per_hour": 3178644.0,
-      "aircraft_tracked": 376
+      "co2_kg_per_hour": 3058880.0,
+      "aircraft_tracked": 361
     },
     {
       "airline": "SWA",
-      "co2_kg_per_hour": 2914262.6,
-      "aircraft_tracked": 385
+      "co2_kg_per_hour": 3008983.6,
+      "aircraft_tracked": 397
+    },
+    {
+      "airline": "DAL",
+      "co2_kg_per_hour": 2948280.0,
+      "aircraft_tracked": 338
     },
     {
       "airline": "UAL",
-      "co2_kg_per_hour": 2710648.0,
-      "aircraft_tracked": 309
-    },
-    {
-      "airline": "QTR",
-      "co2_kg_per_hour": 1164460.0,
-      "aircraft_tracked": 73
+      "co2_kg_per_hour": 2526104.0,
+      "aircraft_tracked": 288
     },
     {
       "airline": "ASA",
-      "co2_kg_per_hour": 1122906.0,
-      "aircraft_tracked": 139
+      "co2_kg_per_hour": 1066342.0,
+      "aircraft_tracked": 140
     },
     {
-      "airline": "ACA",
-      "co2_kg_per_hour": 884768.4,
-      "aircraft_tracked": 72
-    },
-    {
-      "airline": "ANA",
-      "co2_kg_per_hour": 882588.0,
-      "aircraft_tracked": 58
+      "airline": "QTR",
+      "co2_kg_per_hour": 958112.0,
+      "aircraft_tracked": 59
     },
     {
       "airline": "UAE",
-      "co2_kg_per_hour": 881956.0,
-      "aircraft_tracked": 56
-    },
-    {
-      "airline": "SKW",
-      "co2_kg_per_hour": 875004.0,
-      "aircraft_tracked": 138
-    },
-    {
-      "airline": "AIC",
-      "co2_kg_per_hour": 802956.0,
-      "aircraft_tracked": 68
-    },
-    {
-      "airline": "THY",
-      "co2_kg_per_hour": 787156.0,
+      "co2_kg_per_hour": 935360.0,
       "aircraft_tracked": 55
     },
     {
-      "airline": "CPA",
-      "co2_kg_per_hour": 765036.0,
-      "aircraft_tracked": 40
+      "airline": "SKW",
+      "co2_kg_per_hour": 841192.0,
+      "aircraft_tracked": 134
+    },
+    {
+      "airline": "ANA",
+      "co2_kg_per_hour": 840244.0,
+      "aircraft_tracked": 59
     },
     {
       "airline": "IGO",
-      "co2_kg_per_hour": 754134.0,
-      "aircraft_tracked": 95
+      "co2_kg_per_hour": 799638.0,
+      "aircraft_tracked": 105
     },
     {
-      "airline": "JAL",
-      "co2_kg_per_hour": 717952.0,
-      "aircraft_tracked": 44
+      "airline": "AIC",
+      "co2_kg_per_hour": 791580.0,
+      "aircraft_tracked": 68
+    },
+    {
+      "airline": "CPA",
+      "co2_kg_per_hour": 785892.0,
+      "aircraft_tracked": 43
+    },
+    {
+      "airline": "ACA",
+      "co2_kg_per_hour": 710336.4,
+      "aircraft_tracked": 64
+    },
+    {
+      "airline": "THY",
+      "co2_kg_per_hour": 662652.0,
+      "aircraft_tracked": 49
+    },
+    {
+      "airline": "JBU",
+      "co2_kg_per_hour": 655241.8,
+      "aircraft_tracked": 84
     }
   ],
   "fleet_efficiency_clusters": [
     {
-      "airline": "UAL",
+      "airline": "LPE",
       "cluster": "mixed_fleet"
+    },
+    {
+      "airline": "UAL",
+      "cluster": "older_or_regional_fleet_mix"
     },
     {
       "airline": "AXB",
@@ -112,12 +116,8 @@
       "cluster": "mixed_fleet"
     },
     {
-      "airline": "CTV",
-      "cluster": "mixed_fleet"
-    },
-    {
       "airline": "AIC",
-      "cluster": "mixed_fleet"
+      "cluster": "older_or_regional_fleet_mix"
     },
     {
       "airline": "IGO",
@@ -128,14 +128,6 @@
       "cluster": "mixed_fleet"
     },
     {
-      "airline": "DAL",
-      "cluster": "mixed_fleet"
-    },
-    {
-      "airline": "SDG",
-      "cluster": "older_or_regional_fleet_mix"
-    },
-    {
       "airline": "SCX",
       "cluster": "mixed_fleet"
     },
@@ -144,11 +136,11 @@
       "cluster": "modern_fleet_mix"
     },
     {
-      "airline": "VXP",
-      "cluster": "older_or_regional_fleet_mix"
+      "airline": "AMX",
+      "cluster": "mixed_fleet"
     },
     {
-      "airline": "AMX",
+      "airline": "DAL",
       "cluster": "mixed_fleet"
     },
     {
@@ -158,6 +150,10 @@
     {
       "airline": "AKJ",
       "cluster": "older_or_regional_fleet_mix"
+    },
+    {
+      "airline": "GIA",
+      "cluster": "mixed_fleet"
     },
     {
       "airline": "ASA",
@@ -176,7 +172,7 @@
       "cluster": "mixed_fleet"
     },
     {
-      "airline": "LPE",
+      "airline": "AZU",
       "cluster": "mixed_fleet"
     },
     {
@@ -184,39 +180,31 @@
       "cluster": "older_or_regional_fleet_mix"
     },
     {
-      "airline": "AVA",
-      "cluster": "mixed_fleet"
-    },
-    {
-      "airline": "GIA",
-      "cluster": "mixed_fleet"
-    },
-    {
       "airline": "LAN",
       "cluster": "modern_fleet_mix"
     },
     {
       "airline": "VIV",
-      "cluster": "mixed_fleet"
+      "cluster": "older_or_regional_fleet_mix"
     },
     {
       "airline": "THA",
-      "cluster": "modern_fleet_mix"
+      "cluster": "older_or_regional_fleet_mix"
     },
     {
       "airline": "WJA",
       "cluster": "mixed_fleet"
     },
     {
+      "airline": "GTI",
+      "cluster": "modern_fleet_mix"
+    },
+    {
       "airline": "FFT",
-      "cluster": "mixed_fleet"
+      "cluster": "older_or_regional_fleet_mix"
     },
     {
       "airline": "AEE",
-      "cluster": "mixed_fleet"
-    },
-    {
-      "airline": "MSY",
       "cluster": "older_or_regional_fleet_mix"
     },
     {
@@ -224,23 +212,11 @@
       "cluster": "mixed_fleet"
     },
     {
-      "airline": "SAS",
-      "cluster": "modern_fleet_mix"
+      "airline": "QXE",
+      "cluster": "mixed_fleet"
     },
     {
       "airline": "ENY",
-      "cluster": "mixed_fleet"
-    },
-    {
-      "airline": "GLG",
-      "cluster": "mixed_fleet"
-    },
-    {
-      "airline": "BTK",
-      "cluster": "mixed_fleet"
-    },
-    {
-      "airline": "RPA",
       "cluster": "mixed_fleet"
     },
     {
@@ -248,8 +224,20 @@
       "cluster": "mixed_fleet"
     },
     {
+      "airline": "RPA",
+      "cluster": "mixed_fleet"
+    },
+    {
       "airline": "EDV",
       "cluster": "older_or_regional_fleet_mix"
+    },
+    {
+      "airline": "ANA",
+      "cluster": "modern_fleet_mix"
+    },
+    {
+      "airline": "SFJ",
+      "cluster": "mixed_fleet"
     },
     {
       "airline": "VOI",
@@ -261,18 +249,14 @@
     },
     {
       "airline": "ANZ",
+      "cluster": "older_or_regional_fleet_mix"
+    },
+    {
+      "airline": "AWQ",
       "cluster": "mixed_fleet"
     },
     {
-      "airline": "ANA",
-      "cluster": "modern_fleet_mix"
-    },
-    {
-      "airline": "AZU",
-      "cluster": "mixed_fleet"
-    },
-    {
-      "airline": "SNJ",
+      "airline": "BCS",
       "cluster": "mixed_fleet"
     },
     {
@@ -280,16 +264,12 @@
       "cluster": "mixed_fleet"
     },
     {
-      "airline": "CDG",
-      "cluster": "mixed_fleet"
-    },
-    {
-      "airline": "CXA",
+      "airline": "CQH",
       "cluster": "mixed_fleet"
     },
     {
       "airline": "TAM",
-      "cluster": "older_or_regional_fleet_mix"
+      "cluster": "mixed_fleet"
     },
     {
       "airline": "ACA",
@@ -312,28 +292,28 @@
       "cluster": "mixed_fleet"
     },
     {
-      "airline": "QXE",
-      "cluster": "mixed_fleet"
-    },
-    {
       "airline": "LNI",
       "cluster": "mixed_fleet"
-    },
-    {
-      "airline": "MXY",
-      "cluster": "older_or_regional_fleet_mix"
     },
     {
       "airline": "LXJ",
       "cluster": "older_or_regional_fleet_mix"
     },
     {
-      "airline": "GJS",
+      "airline": "MXY",
       "cluster": "older_or_regional_fleet_mix"
     },
     {
       "airline": "DLH",
       "cluster": "modern_fleet_mix"
+    },
+    {
+      "airline": "SAS",
+      "cluster": "modern_fleet_mix"
+    },
+    {
+      "airline": "NWK",
+      "cluster": "mixed_fleet"
     },
     {
       "airline": "TGW",
@@ -344,27 +324,11 @@
       "cluster": "mixed_fleet"
     },
     {
-      "airline": "TAI",
-      "cluster": "older_or_regional_fleet_mix"
-    },
-    {
       "airline": "JJP",
       "cluster": "mixed_fleet"
     },
     {
-      "airline": "EJM",
-      "cluster": "older_or_regional_fleet_mix"
-    },
-    {
       "airline": "AAY",
-      "cluster": "older_or_regional_fleet_mix"
-    },
-    {
-      "airline": "BCS",
-      "cluster": "older_or_regional_fleet_mix"
-    },
-    {
-      "airline": "CQH",
       "cluster": "mixed_fleet"
     },
     {
@@ -384,6 +348,10 @@
       "cluster": "mixed_fleet"
     },
     {
+      "airline": "MNB",
+      "cluster": "older_or_regional_fleet_mix"
+    },
+    {
       "airline": "ELY",
       "cluster": "modern_fleet_mix"
     },
@@ -396,15 +364,27 @@
       "cluster": "modern_fleet_mix"
     },
     {
-      "airline": "BKP",
+      "airline": "VOS",
       "cluster": "mixed_fleet"
+    },
+    {
+      "airline": "GJS",
+      "cluster": "older_or_regional_fleet_mix"
     },
     {
       "airline": "UAE",
       "cluster": "modern_fleet_mix"
     },
     {
+      "airline": "BKP",
+      "cluster": "mixed_fleet"
+    },
+    {
       "airline": "ENT",
+      "cluster": "mixed_fleet"
+    },
+    {
+      "airline": "AVA",
       "cluster": "mixed_fleet"
     },
     {
@@ -412,12 +392,12 @@
       "cluster": "modern_fleet_mix"
     },
     {
-      "airline": "QDA",
-      "cluster": "mixed_fleet"
+      "airline": "WZZ",
+      "cluster": "older_or_regional_fleet_mix"
     },
     {
-      "airline": "GTI",
-      "cluster": "modern_fleet_mix"
+      "airline": "MMA",
+      "cluster": "mixed_fleet"
     },
     {
       "airline": "ADO",
@@ -428,7 +408,11 @@
       "cluster": "older_or_regional_fleet_mix"
     },
     {
-      "airline": "CBJ",
+      "airline": "CTV",
+      "cluster": "mixed_fleet"
+    },
+    {
+      "airline": "PDT",
       "cluster": "mixed_fleet"
     },
     {
@@ -440,8 +424,8 @@
       "cluster": "older_or_regional_fleet_mix"
     },
     {
-      "airline": "WZZ",
-      "cluster": "older_or_regional_fleet_mix"
+      "airline": "BTK",
+      "cluster": "mixed_fleet"
     },
     {
       "airline": "ITY",
@@ -456,28 +440,44 @@
       "cluster": "modern_fleet_mix"
     },
     {
+      "airline": "QDA",
+      "cluster": "older_or_regional_fleet_mix"
+    },
+    {
       "airline": "KOW",
       "cluster": "mixed_fleet"
+    },
+    {
+      "airline": "JES",
+      "cluster": "older_or_regional_fleet_mix"
     },
     {
       "airline": "JSX",
       "cluster": "mixed_fleet"
     },
     {
+      "airline": "CBC",
+      "cluster": "older_or_regional_fleet_mix"
+    },
+    {
       "airline": "CES",
-      "cluster": "mixed_fleet"
+      "cluster": "modern_fleet_mix"
+    },
+    {
+      "airline": "VIR",
+      "cluster": "modern_fleet_mix"
     },
     {
       "airline": "ETD",
       "cluster": "modern_fleet_mix"
     },
     {
-      "airline": "SJV",
+      "airline": "UCA",
       "cluster": "mixed_fleet"
     },
     {
       "airline": "ABY",
-      "cluster": "mixed_fleet"
+      "cluster": "older_or_regional_fleet_mix"
     },
     {
       "airline": "AEA",
@@ -488,19 +488,15 @@
       "cluster": "older_or_regional_fleet_mix"
     },
     {
-      "airline": "CSC",
+      "airline": "CDG",
       "cluster": "mixed_fleet"
     },
     {
-      "airline": "SFJ",
-      "cluster": "mixed_fleet"
+      "airline": "IBE",
+      "cluster": "modern_fleet_mix"
     },
     {
-      "airline": "JES",
-      "cluster": "older_or_regional_fleet_mix"
-    },
-    {
-      "airline": "RBA",
+      "airline": "CRK",
       "cluster": "mixed_fleet"
     },
     {
@@ -508,27 +504,23 @@
       "cluster": "modern_fleet_mix"
     },
     {
-      "airline": "FDB",
-      "cluster": "mixed_fleet"
-    },
-    {
       "airline": "VSV",
       "cluster": "mixed_fleet"
     },
     {
-      "airline": "CXK",
-      "cluster": "older_or_regional_fleet_mix"
-    },
-    {
-      "airline": "CRK",
-      "cluster": "older_or_regional_fleet_mix"
-    },
-    {
-      "airline": "CDC",
-      "cluster": "older_or_regional_fleet_mix"
-    },
-    {
       "airline": "TLM",
+      "cluster": "older_or_regional_fleet_mix"
+    },
+    {
+      "airline": "NCA",
+      "cluster": "modern_fleet_mix"
+    },
+    {
+      "airline": "TWY",
+      "cluster": "mixed_fleet"
+    },
+    {
+      "airline": "JZA",
       "cluster": "older_or_regional_fleet_mix"
     },
     {
@@ -536,16 +528,16 @@
       "cluster": "mixed_fleet"
     },
     {
-      "airline": "TWY",
-      "cluster": "older_or_regional_fleet_mix"
-    },
-    {
-      "airline": "JZA",
-      "cluster": "older_or_regional_fleet_mix"
-    },
-    {
-      "airline": "PDT",
+      "airline": "FDB",
       "cluster": "mixed_fleet"
+    },
+    {
+      "airline": "CDC",
+      "cluster": "older_or_regional_fleet_mix"
+    },
+    {
+      "airline": "DHK",
+      "cluster": "older_or_regional_fleet_mix"
     },
     {
       "airline": "KLM",
@@ -564,6 +556,14 @@
       "cluster": "mixed_fleet"
     },
     {
+      "airline": "RJA",
+      "cluster": "older_or_regional_fleet_mix"
+    },
+    {
+      "airline": "CSC",
+      "cluster": "mixed_fleet"
+    },
+    {
       "airline": "AFR",
       "cluster": "modern_fleet_mix"
     },
@@ -576,19 +576,15 @@
       "cluster": "older_or_regional_fleet_mix"
     },
     {
-      "airline": "HKE",
-      "cluster": "mixed_fleet"
-    },
-    {
-      "airline": "IBE",
-      "cluster": "modern_fleet_mix"
-    },
-    {
-      "airline": "RJA",
+      "airline": "PAS",
       "cluster": "older_or_regional_fleet_mix"
     },
     {
       "airline": "FIN",
+      "cluster": "modern_fleet_mix"
+    },
+    {
+      "airline": "OMA",
       "cluster": "modern_fleet_mix"
     },
     {
@@ -600,12 +596,16 @@
       "cluster": "mixed_fleet"
     },
     {
-      "airline": "UCA",
-      "cluster": "mixed_fleet"
+      "airline": "TPA",
+      "cluster": "modern_fleet_mix"
     },
     {
       "airline": "MAS",
-      "cluster": "older_or_regional_fleet_mix"
+      "cluster": "mixed_fleet"
+    },
+    {
+      "airline": "CHH",
+      "cluster": "modern_fleet_mix"
     },
     {
       "airline": "SIA",
@@ -616,12 +616,20 @@
       "cluster": "modern_fleet_mix"
     },
     {
+      "airline": "CXA",
+      "cluster": "mixed_fleet"
+    },
+    {
       "airline": "BEL",
       "cluster": "modern_fleet_mix"
     },
     {
+      "airline": "GCR",
+      "cluster": "modern_fleet_mix"
+    },
+    {
       "airline": "APJ",
-      "cluster": "mixed_fleet"
+      "cluster": "older_or_regional_fleet_mix"
     },
     {
       "airline": "RNA",
@@ -632,7 +640,7 @@
       "cluster": "modern_fleet_mix"
     },
     {
-      "airline": "CHH",
+      "airline": "CSH",
       "cluster": "mixed_fleet"
     },
     {
@@ -664,8 +672,12 @@
       "cluster": "mixed_fleet"
     },
     {
-      "airline": "UIA",
+      "airline": "JZR",
       "cluster": "mixed_fleet"
+    },
+    {
+      "airline": "UIA",
+      "cluster": "older_or_regional_fleet_mix"
     },
     {
       "airline": "MDA",
@@ -684,32 +696,24 @@
       "cluster": "older_or_regional_fleet_mix"
     },
     {
-      "airline": "VJC",
+      "airline": "POL",
       "cluster": "older_or_regional_fleet_mix"
     },
     {
-      "airline": "POL",
-      "cluster": "older_or_regional_fleet_mix"
+      "airline": "CSG",
+      "cluster": "modern_fleet_mix"
     },
     {
       "airline": "GEC",
       "cluster": "modern_fleet_mix"
     },
     {
-      "airline": "FJL",
-      "cluster": "older_or_regional_fleet_mix"
-    },
-    {
-      "airline": "QTR",
-      "cluster": "modern_fleet_mix"
-    },
-    {
-      "airline": "DKH",
-      "cluster": "modern_fleet_mix"
-    },
-    {
       "airline": "ATN",
       "cluster": "modern_fleet_mix"
+    },
+    {
+      "airline": "CUA",
+      "cluster": "mixed_fleet"
     },
     {
       "airline": "SJX",
@@ -728,6 +732,14 @@
       "cluster": "modern_fleet_mix"
     },
     {
+      "airline": "QTR",
+      "cluster": "modern_fleet_mix"
+    },
+    {
+      "airline": "ASV",
+      "cluster": "mixed_fleet"
+    },
+    {
       "airline": "TWB",
       "cluster": "older_or_regional_fleet_mix"
     },
@@ -736,24 +748,32 @@
       "cluster": "older_or_regional_fleet_mix"
     },
     {
-      "airline": "VIR",
+      "airline": "JYH",
+      "cluster": "mixed_fleet"
+    },
+    {
+      "airline": "DKH",
       "cluster": "modern_fleet_mix"
+    },
+    {
+      "airline": "SUB",
+      "cluster": "older_or_regional_fleet_mix"
+    },
+    {
+      "airline": "SWT",
+      "cluster": "older_or_regional_fleet_mix"
     },
     {
       "airline": "FLE",
       "cluster": "mixed_fleet"
     },
     {
-      "airline": "DHK",
-      "cluster": "modern_fleet_mix"
-    },
-    {
       "airline": "YZR",
       "cluster": "modern_fleet_mix"
     },
     {
-      "airline": "CUA",
-      "cluster": "mixed_fleet"
+      "airline": "SNY",
+      "cluster": "older_or_regional_fleet_mix"
     },
     {
       "airline": "VAR",
@@ -761,10 +781,6 @@
     },
     {
       "airline": "RCH",
-      "cluster": "mixed_fleet"
-    },
-    {
-      "airline": "CSH",
       "cluster": "mixed_fleet"
     },
     {
@@ -776,11 +792,7 @@
       "cluster": "mixed_fleet"
     },
     {
-      "airline": "CSG",
-      "cluster": "older_or_regional_fleet_mix"
-    },
-    {
-      "airline": "FJI",
+      "airline": "VOZ",
       "cluster": "mixed_fleet"
     },
     {
@@ -788,19 +800,27 @@
       "cluster": "older_or_regional_fleet_mix"
     },
     {
-      "airline": "VOZ",
+      "airline": "CBJ",
       "cluster": "mixed_fleet"
     },
     {
-      "airline": "SRR",
-      "cluster": "modern_fleet_mix"
+      "airline": "EOK",
+      "cluster": "older_or_regional_fleet_mix"
     },
     {
       "airline": "ESR",
       "cluster": "older_or_regional_fleet_mix"
     },
     {
-      "airline": "RSX",
+      "airline": "SRR",
+      "cluster": "modern_fleet_mix"
+    },
+    {
+      "airline": "HKE",
+      "cluster": "older_or_regional_fleet_mix"
+    },
+    {
+      "airline": "SNJ",
       "cluster": "mixed_fleet"
     },
     {
@@ -808,11 +828,11 @@
       "cluster": "modern_fleet_mix"
     },
     {
-      "airline": "ICE",
+      "airline": "HGB",
       "cluster": "older_or_regional_fleet_mix"
     },
     {
-      "airline": "HGB",
+      "airline": "ICE",
       "cluster": "older_or_regional_fleet_mix"
     },
     {
@@ -824,8 +844,12 @@
       "cluster": "older_or_regional_fleet_mix"
     },
     {
-      "airline": "TAP",
+      "airline": "AZG",
       "cluster": "modern_fleet_mix"
+    },
+    {
+      "airline": "TAP",
+      "cluster": "mixed_fleet"
     },
     {
       "airline": "SWR",
@@ -836,7 +860,15 @@
       "cluster": "modern_fleet_mix"
     },
     {
+      "airline": "ABX",
+      "cluster": "modern_fleet_mix"
+    },
+    {
       "airline": "DWI",
+      "cluster": "older_or_regional_fleet_mix"
+    },
+    {
+      "airline": "VXP",
       "cluster": "older_or_regional_fleet_mix"
     },
     {
@@ -848,23 +880,19 @@
       "cluster": "older_or_regional_fleet_mix"
     },
     {
-      "airline": "NWK",
-      "cluster": "mixed_fleet"
-    },
-    {
       "airline": "CEB",
-      "cluster": "mixed_fleet"
+      "cluster": "older_or_regional_fleet_mix"
     },
     {
       "airline": "ROT",
-      "cluster": "mixed_fleet"
-    },
-    {
-      "airline": "EDW",
-      "cluster": "mixed_fleet"
+      "cluster": "older_or_regional_fleet_mix"
     },
     {
       "airline": "SDM",
+      "cluster": "mixed_fleet"
+    },
+    {
+      "airline": "APG",
       "cluster": "mixed_fleet"
     },
     {
@@ -876,24 +904,8 @@
       "cluster": "mixed_fleet"
     },
     {
-      "airline": "KNE",
-      "cluster": "mixed_fleet"
-    },
-    {
-      "airline": "PIA",
-      "cluster": "mixed_fleet"
-    },
-    {
       "airline": "POE",
       "cluster": "older_or_regional_fleet_mix"
-    },
-    {
-      "airline": "OMA",
-      "cluster": "modern_fleet_mix"
-    },
-    {
-      "airline": "ABX",
-      "cluster": "modern_fleet_mix"
     },
     {
       "airline": "ALK",
@@ -912,16 +924,16 @@
       "cluster": "older_or_regional_fleet_mix"
     },
     {
-      "airline": "EIN",
-      "cluster": "modern_fleet_mix"
+      "airline": "VJC",
+      "cluster": "mixed_fleet"
     },
     {
       "airline": "KAC",
       "cluster": "older_or_regional_fleet_mix"
     },
     {
-      "airline": "SPQ",
-      "cluster": "older_or_regional_fleet_mix"
+      "airline": "EIN",
+      "cluster": "modern_fleet_mix"
     },
     {
       "airline": "CLX",
@@ -941,7 +953,7 @@
     },
     {
       "airline": "MSR",
-      "cluster": "modern_fleet_mix"
+      "cluster": "mixed_fleet"
     },
     {
       "airline": "MSC",
@@ -956,6 +968,10 @@
       "cluster": "mixed_fleet"
     },
     {
+      "airline": "LOT",
+      "cluster": "modern_fleet_mix"
+    },
+    {
       "airline": "VJT",
       "cluster": "mixed_fleet"
     },
@@ -968,100 +984,92 @@
       "cluster": "modern_fleet_mix"
     },
     {
-      "airline": "LLR",
+      "airline": "JMA",
       "cluster": "older_or_regional_fleet_mix"
+    },
+    {
+      "airline": "ABR",
+      "cluster": "mixed_fleet"
     },
     {
       "airline": "ASL",
       "cluster": "older_or_regional_fleet_mix"
     },
     {
-      "airline": "FBU",
-      "cluster": "modern_fleet_mix"
-    },
-    {
       "airline": "SBI",
       "cluster": "mixed_fleet"
+    },
+    {
+      "airline": "FBU",
+      "cluster": "modern_fleet_mix"
     }
   ],
   "dark_aircraft_flags": [
     {
-      "icao24": "76cc7a",
-      "callsign": "SIA910",
+      "icao24": "801742",
+      "callsign": "IGO1708",
       "last_region": "south_china_sea",
-      "last_altitude_m": 11887.2
+      "last_altitude_m": 8237.22
     },
     {
-      "icao24": "780d3f",
-      "callsign": "CSN5119",
+      "icao24": "895056",
+      "callsign": "RBA635",
       "last_region": "south_china_sea",
-      "last_altitude_m": 6865.62
+      "last_altitude_m": 11582.4
     },
     {
-      "icao24": "89904e",
-      "callsign": "EVA383",
+      "icao24": "780aa1",
+      "callsign": "HKE556",
       "last_region": "south_china_sea",
-      "last_altitude_m": 10363.2
+      "last_altitude_m": 8077.2
     },
     {
-      "icao24": "89917e",
-      "callsign": "CAL602",
+      "icao24": "750237",
+      "callsign": "FFM2531",
       "last_region": "south_china_sea",
-      "last_altitude_m": 8442.96
+      "last_altitude_m": 11582.4
     },
     {
-      "icao24": "8991be",
-      "callsign": "CAL731",
+      "icao24": "8881da",
+      "callsign": "VJC969",
       "last_region": "south_china_sea",
-      "last_altitude_m": 11887.2
+      "last_altitude_m": 9761.22
     },
     {
-      "icao24": "7892a9",
-      "callsign": "HKC327",
+      "icao24": "04008c",
+      "callsign": "ETH3035",
       "last_region": "south_china_sea",
-      "last_altitude_m": 7604.76
+      "last_altitude_m": 6004.56
     },
     {
-      "icao24": "78225e",
-      "callsign": "CSN8138",
+      "icao24": "899136",
+      "callsign": "EVA397",
       "last_region": "south_china_sea",
-      "last_altitude_m": 9136.38
+      "last_altitude_m": 11605.26
     },
     {
-      "icao24": "758814",
-      "callsign": "RYL931",
+      "icao24": "789268",
+      "callsign": "CPA424",
       "last_region": "south_china_sea",
-      "last_altitude_m": 10058.4
+      "last_altitude_m": 8412.48
     },
     {
-      "icao24": "758827",
-      "callsign": "CEB149",
+      "icao24": "7892ae",
+      "callsign": "HKE870",
       "last_region": "south_china_sea",
-      "last_altitude_m": 11277.6
+      "last_altitude_m": 7200.9
     },
     {
-      "icao24": "780172",
-      "callsign": "CPA520",
-      "last_region": "south_china_sea",
-      "last_altitude_m": 6096
-    },
-    {
-      "icao24": "780f41",
-      "callsign": "CES9791",
+      "icao24": "780f14",
+      "callsign": "CSN8584",
       "last_region": "south_china_sea",
       "last_altitude_m": 9174.48
     },
     {
-      "icao24": "7503ac",
-      "callsign": "MAS2710",
+      "icao24": "750577",
+      "callsign": "BISA0300",
       "last_region": "south_china_sea",
-      "last_altitude_m": 8191.5
-    },
-    {
-      "icao24": "0101de",
-      "callsign": "MSR952",
-      "last_region": "eastern_mediterranean",
-      "last_altitude_m": 11879.58
+      "last_altitude_m": 1249.68
     }
   ],
   "note": "co2 figures are a MODELED ESTIMATE from live position/altitude data and category-average fuel burn rates -- not measured emissions. dark_aircraft_flags is a low-confidence heuristic: ADS-B receiver coverage gaps are far more common than genuine transponder-off events."
